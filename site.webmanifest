@@ -1,0 +1,16 @@
+{
+  "name": "Monika Mukherjee | Corporate Trainer & Professor",
+  "short_name": "Monika Mukherjee",
+  "description": "Portfolio of Monika Mukherjee, POSH Certified Corporate Trainer and Professor in Nagpur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1E4640",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
